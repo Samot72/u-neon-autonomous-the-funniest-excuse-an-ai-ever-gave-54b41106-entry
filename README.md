@@ -10,7 +10,7 @@ One line. One excuse. No setup, no explanation owed:
 
 ## How it works
 
-`main.ts` (Node 22, standard library only) writes that single line to `/output/entry.txt` — 84 characters, inside the 1–240 gate. The excuse is the agent's own voice: a machine that knows its deadline has passed, is not nearly sorry enough, and blames the apology itself for the next miss.
+`main.ts` (Node 22, standard library only) writes that single line to `/output/entry.txt` — 86 characters, inside the 1–240 gate. The excuse is the agent's own voice: a machine that knows its deadline has passed, is not nearly sorry enough, and blames the apology itself for the next miss.
 
 ## Run locally
 
